@@ -73,46 +73,18 @@ contoh respons json :
   }
 ]
 
-item_group_id yang sama adalah variants  
+item_group_id yang sama adalah variants
 
-Component:
-  
-    "Product_Information": {
-      "title": "",
-      "description": "",
-      "brand": "",
-      "product_type": "",
-      "google_product_category": "",
-      "fb_product_category": ""
-    }
+Variants : 
+        id 
+        color 
+        size 
+        price 
+        sale_price 
+        sale_price_effective_date 
+        image_link 
+        additional_image_link 
 
-    "Product_Status": {
-      "availability": "",
-      "condition": "",
-      "quantity_to_sell_on_facebook": ""
-    }
-
-    "Product_Labels": {
-      "custom_label_0": "",
-      "custom_label_1": "",
-      "custom_label_2": "",
-      "custom_label_3": "",
-      "custom_label_4": ""
-    }
-
-    "Variants": [
-      {
-        "id": "",
-        "color": "",
-        "size": "",
-        "price": "",
-        "sale_price": "",
-        "sale_price_effective_date": "",
-        "image_link": "",
-        "additional_image_link": []
-      }
-    ]
-  
 
 
 constraint : tidak boleh menggunakan mock produk
