@@ -40,7 +40,7 @@ Root
     ├── Toast
     └── Loading
 
-produk di ambil dari https://axednjikcambzbkxyqpp.supabase.co/functions/v1/trx-products
+produk di ambil dari edgefunction no-jwt = https://axednjikcambzbkxyqpp.supabase.co/functions/v1/trx-products 
 contoh respons json :
 [
   {
